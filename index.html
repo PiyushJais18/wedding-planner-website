@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Weddings – Wedding Planner</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Georgia", serif;
+            background: #efa5b9;
+            color: #151414;
+        }
+        header {
+            background: #ffedf3;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #681a35;
+        }
+        header h1 {
+            margin: 0;
+            color: #f16789;
+            font-size: 32px;
+        }
+        nav a {
+            text-decoration: none;
+            margin-left: 20px;
+            color: #a3546a;
+            font-weight: bold;
+        }
+        .hero {
+            background: url("https://t3.ftcdn.net/jpg/07/64/61/74/360_F_764617449_BdInheQjvZEnTBX7nV8zO3yyCcPi4Mh4.jpg")
+            center/cover no-repeat;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 4px #00000088;
+        }
+        .hero h2 {
+            font-size: 48px;
+        }
+
+        section {
+            padding: 60px 50px;
+        }
+        h2 {
+            color: #8c253f;
+            margin-bottom: 20px;
+            font-size: 36px;
+        }
+
+        /* Portfolio */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .portfolio-grid img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px #00000022;
+        }
+
+        /* Testimonials */
+        .testimonial {
+            background: #ffeaf0;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border-left: 5px solid #c96c84;
+        }
+        .testimonial p {
+            margin: 0;
+        }
+        .testimonial strong {
+            display: block;
+            margin-top: 10px;
+            color: #a1415a;
+        }
+
+        /* Form */
+        form input, form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            margin-bottom: 16px;
+            border: 1px solid #e3c4cf;
+            border-radius: 6px;
+        }
+        button {
+            background: #c96c84;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #ffedf3;
+            margin-top: 40px;
+            border-top: 1px solid #f1d8e1;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Happylife Weddings....</h1>
+    <nav>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>Creating Unforgettable Moments...</h2>
+</div>
+
+<section id="portfolio">
+    <h2>Our Portfolio</h2>
+    <div class="portfolio-grid">
+        <img src="https://images.unsplash.com/photo-1672190877749-815628ced93a?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Wedding Setup">
+        <img src="https://images.pexels.com/photos/265856/pexels-photo-265856.jpeg" alt="Ceremony">
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/061/000/187/small/dramatic-wedding-stage-with-suspended-bulbs-and-cascading-garden-roses-in-golden-ambient-lighting-photo.jpeg" alt="Bride and Groom">
+    </div>
+</section>
+
+<section id="testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonial">
+        <p>“Absolutely magical! They turned our vision into reality and handled every detail flawlessly.”</p>
+        <strong>— Prince & Sakshi</strong>
+    </div>
+
+    <div class="testimonial">
+        <p>“Professional, creative, and organized. Our wedding day was perfect thanks to this team!”</p>
+        <strong>— Samarth & Priya</strong>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Inquiry Form</h2>
+    <form>
+        <label>Name:</label>
+        <input type="text" placeholder="Your full name">
+
+        <label>Email:</label>
+        <input type="email" placeholder="Your email">
+
+        <label>Wedding Date:</label>
+        <input type="date">
+
+        <label>Tell us about your dream wedding:</label>
+        <textarea rows="5" placeholder="Describe your event..."></textarea>
+
+        <button type="submit">Submit Inquiry</button>
+    </form>
+</section>
+
+<footer>
+    © 2025 Happylife Weddings — Creating memories that last a lifetime.
+</footer>
+
+</body>
+</html>
